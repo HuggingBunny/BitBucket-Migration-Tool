@@ -1,4 +1,4 @@
-# MigrateKit — Bitbucket → GitHub Migration Manager
+# Bitbucket Migration Tool — Bitbucket → GitHub Migration Manager
 
 A clickable web-based prototype for Fortune 500 teams managing Bitbucket-to-GitHub migrations during M&A events.
 

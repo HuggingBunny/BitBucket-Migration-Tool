@@ -1,5 +1,5 @@
 {
-  "name": "bb-to-gh-migration",
+  "name": "bitbucket-migration-tool",
   "private": true,
   "version": "0.0.0",
   "type": "module",

@@ -34,7 +34,7 @@ export default function Dashboard({ onOpenMigration, onOpenSettings, onOpenLogs 
               M
             </div>
             <div>
-              <h1 className="text-base font-semibold text-gray-100 leading-tight">MigrateKit</h1>
+              <h1 className="text-base font-semibold text-gray-100 leading-tight">Bitbucket Migration Tool</h1>
               <p className="text-xs text-gray-500">Bitbucket → GitHub Migration Manager</p>
             </div>
           </div>
