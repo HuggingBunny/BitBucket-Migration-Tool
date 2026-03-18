@@ -1,5 +1,7 @@
 # Bitbucket Migration Tool — Bitbucket → GitHub Migration Manager
 
+*Part of the [HuggingBunny Open Source Suite](https://github.com/HuggingBunny)*
+
 A clickable web-based prototype for Fortune 500 teams managing Bitbucket-to-GitHub migrations during M&A events.
 
 > **Status:** UI mockup / prototype — fully navigable, localStorage-backed, report-exportable. Not yet wired to live APIs.
